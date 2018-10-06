@@ -1,7 +1,7 @@
 ## Getting Started
 First thing you'll need is a Sequestrum config in your dotfiles so it can properly manage your dotfiles.
 
-See the [Configuration Wiki Page](filler) for more details on how to configure the config.
+See the [Configuration Wiki Page](https://github.com/iiPlasma/sequestrum/wiki/Configuration) for more details on how to configure the config.
 
 ## Running
 ```
