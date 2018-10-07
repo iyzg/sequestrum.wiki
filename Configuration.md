@@ -31,7 +31,9 @@ vimPackage or binPackage).
 
 ## Option Formats
 1. directoryName:
-`directoryName: <name>`
+```
+directoryName: <name>
+```
 2. links:
 ```
 links:
