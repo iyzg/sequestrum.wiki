@@ -28,3 +28,26 @@ vimPackage or binPackage).
 - [Mandatory] links: Self explanatory
 - [Optional] commandsBefore: Commands ran before operations
 - [Optional] commandsAfter: Commands ran after operations
+
+## Option Formats
+1. directoryName:
+`directoryName: <name>`
+2. links:
+```
+links:
+    - <dotfile filename>: <local filename>
+```    
+3. commandsBefore:
+```
+commandsBefore:
+    - (list of commands to run)
+    - (second command)
+    - (etc.)
+```
+4. commandsAfter:
+```
+commandsAfter:
+    - (list of commands to run)
+    - (second command)
+    - (etc.)
+```
