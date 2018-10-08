@@ -1,3 +1,3 @@
-- [Home](Home.md)
-    - [Configuration](Configuration.md)
-    - [Issues](Issues.md)
+- [Home](https://github.com/iiPlasma/sequestrum/wiki/Home.md)
+    - [Configuration](https://github.com/iiPlasma/sequestrum/wiki/Configuration.md)
+    - [Issues](https://github.com/iiPlasma/sequestrum/wiki/Issues.md)
