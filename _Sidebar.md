@@ -1,2 +1,3 @@
 - [Home](Home.md)
     - [Configuration](Configuration.md)
+    - [Issues](Issues.md)
