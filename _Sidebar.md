@@ -1,3 +1,4 @@
 - [Home](https://github.com/iiPlasma/sequestrum/wiki/Home)
     - [Configuration](https://github.com/iiPlasma/sequestrum/wiki/Configuration)
+    - [Guide](https://github.com/iiPlasma/sequestrum/wiki/Guide)
     - [Issues](https://github.com/iiPlasma/sequestrum/wiki/Issues)
