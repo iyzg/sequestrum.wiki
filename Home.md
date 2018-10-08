@@ -10,11 +10,9 @@ usage: sequestrum [-h] [-i INSTALL | -r | -s | -u UNLINK]
 optional arguments:
   -h, --help            show this help message and exit
   -i INSTALL, --install INSTALL
-                        Install packages onto local system. Use all to install
-                        all packages.
+        Install packages onto local system. Use all to install all packages.
   -r, --refresh         Refresh your dotfiles based on your config.
   -s, --setup           Setup dotfile directory. Only run this once.
   -u UNLINK, --unlink UNLINK
-                        Unlink packages from local system. Use all to unlink
-                        all packages.
+        Unlink packages from local system. Use all to unlink all packages.
 ```
