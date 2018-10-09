@@ -12,7 +12,6 @@ optional arguments:
   -i INSTALL, --install INSTALL
         Install packages onto local system. Use all to install all packages.
   -r, --refresh         Refresh your dotfiles based on your config.
-  -s, --setup           Setup dotfile directory. Only run this once.
   -u UNLINK, --unlink UNLINK
         Unlink packages from local system. Use all to unlink all packages.
 ```
