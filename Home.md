@@ -4,14 +4,10 @@ First thing you'll need is a Sequestrum config in your dotfiles so it can proper
 See the [Configuration Wiki Page](https://github.com/iiPlasma/sequestrum/wiki/Configuration) for more details on how to configure the config.
 
 ## Running
-```
-usage: sequestrum [-h] [-i INSTALL | -r | -s | -u UNLINK]
-
-optional arguments:
-  -h, --help            show this help message and exit
-  -i INSTALL, --install INSTALL
-        Install packages onto local system. Use all to install all packages.
-  -r, --refresh         Refresh your dotfiles based on your config.
-  -u UNLINK, --unlink UNLINK
-        Unlink packages from local system. Use all to unlink all packages.
+``````
+sequestrum 2.0.0 - dotfile manager
+=> [a]dd [location] [package] - Add a file/folder to a package and install it.
+=> [h]elp - To see this message.
+=> [i]nstall [package] - Install package onto local system.
+=> [u]nlink  [package] - Unlink package from local system.
 ```
